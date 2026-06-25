@@ -1,0 +1,31 @@
+'use client'
+
+import React, { ReactNode } from 'react'
+import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
+import { SupabaseProvider } from '@/lib/supabase/provider'
+import { Toaster } from '@/components/ui/toaster'
+
+const queryClient = new QueryClient({
+  defaultOptions: {
+    queries: {
+      staleTime: 1000 * 60 * 5, // 5 minutes
+      gcTime: 1000 * 60 * 10, // 10 minutes
+      retry: 1,
+      refetchOnWindowFocus: false,
+    },
+    mutations: {
+      retry: 1,
+    },
+  },
+})
+
+export function Providers({ children }: { children: ReactNode }) {
+  return (
+    <QueryClientProvider client={queryClient}>
+      <SupabaseProvider>
+        {children}
+        <Toaster />
+      </SupabaseProvider>
+    </QueryClientProvider>
+  )
+}

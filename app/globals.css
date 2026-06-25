@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  @apply border-border;
+}
+
+body {
+  @apply bg-brand-dark text-brand-white;
+}
+
+/* Glassmorphism */
+.glassmorphic {
+  @apply bg-opacity-10 backdrop-blur-md border border-white/10 rounded-lg;
+}
+
+.glassmorphic-dark {
+  @apply bg-black/30 backdrop-blur-lg border border-white/5 rounded-xl;
+}
+
+/* Premium Dark Theme */
+.card-premium {
+  @apply bg-brand-black/50 border border-brand-purple/20 rounded-xl backdrop-blur-sm hover:border-brand-purple/40 transition-all duration-300;
+}
+
+/* Smooth Transitions */
+@layer components {
+  .transition-smooth {
+    @apply transition-all duration-300 ease-in-out;
+  }
+
+  .input-premium {
+    @apply bg-brand-black/50 border border-brand-purple/20 rounded-lg px-4 py-2 text-brand-white placeholder:text-gray-400 focus:outline-none focus:border-brand-purple focus:ring-1 focus:ring-brand-purple/50 transition-smooth;
+  }
+
+  .btn-primary {
+    @apply bg-brand-purple hover:bg-brand-purple-dark text-white font-semibold py-2 px-6 rounded-lg transition-smooth focus:outline-none focus:ring-2 focus:ring-brand-purple/50;
+  }
+
+  .btn-secondary {
+    @apply bg-brand-black/50 border border-brand-purple/20 hover:border-brand-purple text-white font-semibold py-2 px-6 rounded-lg transition-smooth focus:outline-none focus:ring-2 focus:ring-brand-purple/50;
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-brand-purple to-brand-purple-dark bg-clip-text text-transparent;
+  }
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  @apply w-2 h-2;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-brand-black/30;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-brand-purple/50 rounded-full hover:bg-brand-purple;
+}
+
+/* Loading Animation */
+@keyframes shimmer {
+  0% {
+    background-position: -1000px 0;
+  }
+  100% {
+    background-position: 1000px 0;
+  }
+}
+
+.animate-shimmer {
+  animation: shimmer 2s infinite;
+  background: linear-gradient(
+    to right,
+    #0f172a 0%,
+    #1f2937 50%,
+    #0f172a 100%
+  );
+  background-size: 1000px 100%;
+}
+
+/* Gradient Background */
+.bg-gradient-dark {
+  background: linear-gradient(135deg, #0f172a 0%, #111827 100%);
+}
+
+/* Responsive Typography */
+@media (max-width: 640px) {
+  h1 {
+    @apply text-2xl;
+  }
+  h2 {
+    @apply text-xl;
+  }
+  h3 {
+    @apply text-lg;
+  }
+}

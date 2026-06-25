@@ -1,0 +1,55 @@
+╔════════════════════════════════════════════════════════════╗
+║          DELIVERY EXPERT - DEPLOY EM 3 PASSOS!             ║
+╚════════════════════════════════════════════════════════════╝
+
+PASSO 1: Abra Supabase (3 min)
+═══════════════════════════════════════════════════════════════
+
+1. Acesse: https://app.supabase.com
+2. Clique: "New Project"
+3. Preencha:
+   - Nome: delivery-expert-prod
+   - Senha: DeliveryExpert@Prod#2026!
+   - Região: Americas
+4. Clique: "Create new project"
+5. ⏳ AGUARDE 3 MINUTOS ⏳
+6. Vá para: Settings → API
+7. COPIE estes 3 valores (Ctrl+C):
+   • Project URL
+   • Public API Key (anon)
+   • Service Role Key (secret)
+
+
+PASSO 2: Abra Terminal (1 min)
+═══════════════════════════════════════════════════════════════
+
+Windows:
+  1. Pressione: Win+R
+  2. Digite: cmd
+  3. Pressione: Enter
+
+Mac/Linux:
+  1. Abra: Terminal
+
+
+PASSO 3: Execute Setup (10 min)
+═══════════════════════════════════════════════════════════════
+
+Cole no terminal:
+
+  cd "C:\Users\User\Desktop\Delivery Expert"
+  bash SETUP.sh
+
+Pressione: Enter
+
+Quando pedir, cole as 3 credenciais do Supabase (Ctrl+V)
+
+Aguarde o deploy terminar...
+
+🎉 PRONTO! Você terá seu URL Netlify!
+
+
+═══════════════════════════════════════════════════════════════
+TEMPO TOTAL: ~15 minutos
+RESULTADO: https://seu-site.netlify.app
+═══════════════════════════════════════════════════════════════

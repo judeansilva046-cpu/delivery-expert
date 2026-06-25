@@ -1,0 +1,303 @@
+================================================================================
+🚀 DELIVERY EXPERT - MASTER SETUP SCRIPTS
+================================================================================
+
+CRIAR 100% DO SETUP EM UM ÚNICO COMANDO!
+
+================================================================================
+SCRIPTS CRIADOS (Escolha UM)
+================================================================================
+
+1. setup-master.sh (Bash)
+   - Para: Mac, Linux, WSL
+   - Comando: bash setup-master.sh
+   - Linhas: 300+
+   - Funcionalidades: Completas
+
+2. setup-master.js (Node.js)
+   - Para: Windows, Mac, Linux (qualquer SO)
+   - Comando: node setup-master.js
+   - Linhas: 400+
+   - Funcionalidades: Completas
+
+3. setup-master.ps1 (PowerShell)
+   - Para: Windows
+   - Comando: .\setup-master.ps1
+   - Linhas: 300+
+   - Funcionalidades: Completas
+
+4. setup-master.bat (Batch)
+   - Para: Windows
+   - Comando: setup-master.bat
+   - Linhas: 200+
+   - Funcionalidades: Completas
+
+================================================================================
+DOCUMENTAÇÃO CRIADA
+================================================================================
+
+1. SETUP_README.md
+   - Índice de todos os scripts
+   - Recomendações por sistema
+   - Comparação de scripts
+   - Pré-requisitos
+   - Troubleshooting
+
+2. SETUP_AUTOMATIZADO.md
+   - Documentação completa
+   - O que cada etapa faz
+   - Output esperado
+   - Variáveis de ambiente
+   - Tratamento de erros
+   - Troubleshooting detalhado
+
+3. QUICK_START.md
+   - Guia rápido em 30 segundos
+   - Comandos prontos para copiar
+   - Opções avançadas
+   - Pós-setup
+
+4. SETUP_CHEATSHEET.md
+   - Cheat sheet para referência rápida
+   - Comandos essenciais
+   - Problemas e soluções
+   - Checklist final
+
+================================================================================
+O QUE CADA SCRIPT FAZ (AUTOMATICAMENTE)
+================================================================================
+
+✅ Verifica Pré-requisitos (30 seg)
+   - Node.js 18+
+   - npm 8+
+   - package.json
+   - Docker
+   - Instala Supabase CLI se necessário
+   - Instala Netlify CLI se necessário
+
+✅ Setup Supabase (2-3 min)
+   - Inicia Docker container localmente
+   - Aguarda ficar pronto (retry automático)
+   - Extrai credenciais automaticamente
+   - Cria .env.local
+   - Aplica migrations do banco
+
+✅ Instala Dependências (1-2 min)
+   - npm install
+   - 342 pacotes
+
+✅ Build do Projeto (1-2 min)
+   - npm run build
+   - TypeScript compilation
+   - Next.js build
+
+✅ Deploy Netlify (2-3 min, opcional)
+   - netlify deploy --prod
+   - Autenticação automática
+   - Upload para produção
+
+📊 TEMPO TOTAL: 7-11 minutos (com deploy)
+              5-8 minutos (sem deploy)
+
+================================================================================
+COMO USAR
+================================================================================
+
+PASSO 1: Abra terminal na pasta do projeto
+   Windows: Clique direito > Terminal
+   Mac/Linux: Terminal ou iTerm
+
+PASSO 2: Cole UM comando:
+
+   Windows Batch:
+   setup-master.bat
+
+   Windows PowerShell:
+   .\setup-master.ps1
+
+   Mac/Linux/WSL:
+   bash setup-master.sh
+
+   Qualquer OS (Node.js):
+   node setup-master.js
+
+PASSO 3: Aguarde 7-11 minutos
+   Os scripts mostram progresso em cada etapa
+
+PASSO 4: Pronto!
+   npm run dev
+   Acesse: http://localhost:3000
+
+================================================================================
+OPÇÕES AVANÇADAS
+================================================================================
+
+Pular Deploy:
+   --skip-deploy ou -SkipDeploy
+
+Apenas Local (sem Netlify):
+   --local-only ou -LocalOnly
+
+Exemplos:
+   bash setup-master.sh --skip-deploy
+   node setup-master.js --local-only
+   .\setup-master.ps1 -SkipDeploy
+
+================================================================================
+QUALIDADE DOS SCRIPTS
+================================================================================
+
+✅ Tratamento de Erros
+   - Verifica cada comando
+   - Mensagens de erro claras
+   - Exit codes apropriados
+
+✅ Feedback Visual
+   - Cores e emojis
+   - Progresso em cada etapa
+   - Resumo final
+
+✅ Segurança
+   - Credenciais apenas locais
+   - Não faz login automático
+   - .env.local no .gitignore
+
+✅ Cross-Platform
+   - Windows, Mac, Linux
+   - WSL suportado
+   - Docker obrigatório
+
+✅ Robustez
+   - Retry automático (Supabase)
+   - Timeout inteligente
+   - Verificações pré-requisitos
+   - Fallback quando necessário
+
+================================================================================
+ARQUIVOS CRIADOS APÓS SETUP
+================================================================================
+
+✅ .env.local
+   - Credenciais Supabase (automático)
+   - OPENAI_API_KEY (você adiciona)
+   - RESEND_API_KEY (você adiciona)
+
+✅ node_modules/
+   - 342 pacotes instalados
+
+✅ .next/
+   - Build compilado
+
+================================================================================
+PÓS-SETUP
+================================================================================
+
+1. Editar .env.local
+   nano .env.local
+   Adicionar:
+   - OPENAI_API_KEY=sk-...
+   - RESEND_API_KEY=re_...
+
+2. Iniciar desenvolvimento
+   npm run dev
+
+3. Acessar aplicação
+   http://localhost:3000
+
+4. Começar a desenvolver!
+
+================================================================================
+TROUBLESHOOTING RÁPIDO
+================================================================================
+
+❌ "supabase: command not found"
+   → npm install -g supabase
+
+❌ "Docker daemon is not running"
+   → Abra Docker Desktop (Mac/Windows)
+   → systemctl start docker (Linux)
+
+❌ "Port 54321 already in use"
+   → supabase stop
+   → Tente novamente
+
+❌ "netlify: command not found"
+   → npm install -g netlify-cli
+
+❌ ".env.local já existe"
+   → O script pergunta se quer recriar
+   → Responda 's' para sim
+
+================================================================================
+COMPARAÇÃO DOS SCRIPTS
+================================================================================
+
+          | Batch | PowerShell | Bash | Node.js
+-----------|-------|-----------|------|----------
+Windows    | ✅    | ✅        | ⚠️   | ✅
+Mac        | ❌    | ❌        | ✅   | ✅
+Linux      | ❌    | ❌        | ✅   | ✅
+Facilidade | ⭐⭐⭐⭐⭐ | ⭐⭐⭐ | ⭐⭐⭐⭐ | ⭐⭐⭐⭐
+Confiab.   | ⭐⭐⭐⭐ | ⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐
+
+Recomendação:
+- Windows: setup-master.bat (melhor) ou node setup-master.js
+- Mac: bash setup-master.sh (melhor) ou node setup-master.js
+- Linux: bash setup-master.sh (melhor) ou node setup-master.js
+
+================================================================================
+PASSO A PASSO SIMPLIFICADO
+================================================================================
+
+1. Escolha seu script (acima)
+2. Cole o comando no terminal
+3. Aguarde 7-11 minutos
+4. npm run dev
+5. http://localhost:3000
+6. 🎉 Pronto!
+
+================================================================================
+DOCUMENTOS DE REFERÊNCIA
+================================================================================
+
+Arquivo                    | Para Quê
+---------------------------|--------------------------------------
+SETUP_README.md             | Escolher e entender os scripts
+SETUP_AUTOMATIZADO.md       | Documentação técnica completa
+QUICK_START.md              | Começar em 30 segundos
+SETUP_CHEATSHEET.md         | Referência rápida durante setup
+
+================================================================================
+CARACTERÍSTICAS PRINCIPAIS
+================================================================================
+
+✨ 100% Automatizado
+✨ Sem Login Manual
+✨ Sem Copiar/Colar Credenciais
+✨ Tratamento Robusto de Erros
+✨ Feedback Visual em Cada Passo
+✨ Cross-Platform (Windows, Mac, Linux)
+✨ Opções Flexíveis (deploy, local, skip)
+✨ Documentação Completa
+✨ 7-11 minutos de Setup Total
+
+================================================================================
+AGORA VOCÊ PODE
+================================================================================
+
+✅ Setup completo em 1 comando
+✅ Sem perder tempo em configuração manual
+✅ Sem risco de errar passos
+✅ Reproducível quantas vezes quiser
+✅ Basta copiar e colar
+
+================================================================================
+
+Próximo Passo: Escolha um script acima e comece!
+
+Para dúvidas, leia SETUP_README.md
+
+Última atualização: 2024-12-24
+Versão: 1.0.0
+
+================================================================================
